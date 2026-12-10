@@ -23,4 +23,4 @@ Here is my [CV].
 [Tianhao Wang]: https://tianhao.wang/
 [Github]: https://github.com/lty12b9b0a1
 [Email]: mailto:tianyuli@u.nus.edu
-[CV]: Tianyu_Li_CV_0912.pdf
+[CV]: CV_Chinese_Tianyu_10_Dec_2026.pdf
