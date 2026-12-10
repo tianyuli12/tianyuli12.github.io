@@ -3,6 +3,13 @@ layout: page
 permalink: /research/
 title: Research
 pubs:
+    - title:   "Safe But Not Secure: Beware of Vulnerable Translations of Unsafe C to Safe Rust"
+      author:  "**Tianyu Li**, Ruishi Li, Bo Wang, Umang Mathur, Prateek Saxena"
+      journal: "Network and Distributed System Security (NDSS) Symposium"
+      note:    "To Appear"
+      year:    "NDSS 2027"
+      # url:   ""
+      
     - title:   "A Star is Reborn: The PHP Interpreter Rewritten in Safe Rust"
       author:  "**Tianyu Li**, Bo Wang, Prateek Saxena, Umang Mathur"
       journal: "Arxiv"
@@ -27,7 +34,7 @@ pubs:
 
     - title:   "Translating C To Rust: Lessons from a User Study"
       author:  "Ruishi Li, Bo Wang, **Tianyu Li**, Prateek Saxena, Ashish Kundu"
-      journal: "Network and Distributed System Security (NDSS) Symposiuma"
+      journal: "Network and Distributed System Security (NDSS) Symposium"
       # note:    ""
       year:    "[NDSS 2025]"
       url:     "https://www.comp.nus.edu.sg/~prateeks/papers/C-Rust-User-Study.pdf"
