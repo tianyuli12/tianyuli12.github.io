@@ -7,7 +7,7 @@ pubs:
       author:  "**Tianyu Li**, Ruishi Li, Bo Wang, Umang Mathur, Prateek Saxena"
       journal: "Network and Distributed System Security (NDSS) Symposium"
       note:    "To Appear"
-      year:    "NDSS 2027"
+      year:    "[NDSS 2027]"
       # url:   ""
       
     - title:   "A Star is Reborn: The PHP Interpreter Rewritten in Safe Rust"
